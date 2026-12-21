@@ -1,11 +1,4 @@
 ## READ ME
 
- <a href="https://creativecommons.org" target="_blank" rel="license noopener noreferrer">
-      CC BY 4.0
-      <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://creativecommons.org" alt="CC">
-      <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://creativecommons.org" alt="BY">
-    </a>
-  </p>
-</footer>
-
+This work is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
 Repository for new GitHub Account.
