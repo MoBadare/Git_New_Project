@@ -10,7 +10,7 @@ library(usethis)
 usethis::use_github()
 
 #You dont need to run this again.
-git_vaccinate()
-git_default_branch_configure()
+git_vaccinate() #DataPrivacy
+git_default_branch_configure() #Tokenization
 gitcreds::gitcreds_set()
 usethis::git_sitrep()
