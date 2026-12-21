@@ -1,2 +1,2 @@
 ## READ ME
-Repository for new GitHub Account.
+Repository for new GitHub Account by Mo Badare.
