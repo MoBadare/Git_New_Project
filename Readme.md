@@ -1,3 +1,2 @@
 ## READ ME
-
-This work is licensed under Mo Badare
+This work is licensed under Mo Badare!
