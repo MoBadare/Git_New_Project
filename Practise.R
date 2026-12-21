@@ -12,4 +12,10 @@ git_default_branch_configure()
 gitcreds::gitcreds_set()
 git_sitrep()
 
-use_git()
+
+install.packages("gh", repos = "https://cloud.r-project.org", type = "binary")
+install.packages("usethis", repos = "https://cloud.r-project.org", type = "binary")
+gh::gh_whoami() #testing if package works
+
+usethis::use_github()
+
